@@ -1,0 +1,19 @@
+# Build output
+*.o
+*.elf
+*.map
+roguebeeb/ROGUE
+roguebeeb/ROGUE.inf
+roguebeeb/rogue_pc
+roguebeeb/rogue
+beebcurses/cursestest
+beebcurses/cursestest_pc
+beebcurses/keytest
+beebcurses/KEYTEST
+beebcurses/CTEST*
+beebrt/rttest
+beebrt/RTTEST*
+
+# Game data written while testing on the PC
+roguebeeb/rogue.save
+roguebeeb/SCORES
